@@ -1,0 +1,14 @@
+{
+  "name": "nailsnow",
+  "description": "NailsNow: Plan your next nail visit.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "nailsnow",
+      "source": "./",
+      "description": "Plan your next nail visit: estimate nail cost, compare nail salons, refill schedule, service picker, nail aftercare, draft salon message."
+    }
+  ]
+}

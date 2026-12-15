@@ -1,0 +1,32 @@
+{
+  "name": "nailsnow",
+  "version": "1.0.0",
+  "description": "Plan your next nail visit: estimate nail cost, compare nail salons, refill schedule, service picker, nail aftercare, draft salon message.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://nails-now.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/nailsnow-plugin",
+  "license": "MIT",
+  "keywords": [
+    "aftercare",
+    "compare",
+    "cost",
+    "draft",
+    "estimate",
+    "message",
+    "nail",
+    "picker",
+    "refill",
+    "salon",
+    "salons",
+    "schedule",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "NailsNow",
+  "documentationUrl": "https://nails-now.magicteams.ai/",
+  "supportUrl": "https://nails-now.magicteams.ai/support",
+  "privacyPolicyUrl": "https://nails-now.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://nails-now.magicteams.ai/terms"
+}
